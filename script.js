@@ -1,6 +1,6 @@
 // Harga contoh demo (placeholder)
 var HARGA = {
-  'Paket Aqiqah Hemat': 1900000, 'Paket Aqiqah Favorit': 2700000, 'Paket Aqiqah Sultan': 4500000,
+  'Paket Aqiqah Putri': 2150000, 'Paket Aqiqah Putra': 3500000, 'Paket Aqiqah Prasmanan': 4850000,
   'Nasi Box': 18000, 'Prasmanan': 35000, 'Tumpeng': 350000,
   'Snack Box': 10000, 'Qurban': 0, 'Catering Harian': 0
 };
