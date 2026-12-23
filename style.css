@@ -117,3 +117,15 @@ footer{background:var(--ink);color:#e8e4f5;text-align:center;padding:2.2rem 1rem
   .reveal{opacity:1;transform:none;transition:none}
   .promo,.service{transition:none}
 }
+
+/* ===== Tema khas Catering Aqiqah: hijau zamrud + emas, lengkung islami ===== */
+:root{--mint:#dcefe2;--peach:#f7e3c3;--pink:#f3d9c8;--lav:#e6e0cf;--ink:#22392c;--accent:#1d6b4f;--accent-dark:#14503a;--bg:#fdf8ee;--card:#fffdf7}
+body{font-family:Georgia,'Times New Roman',serif}
+h1,h2,h3,.brand{font-family:Georgia,serif;letter-spacing:.01em}
+.hero-photo img{border-radius:999px 999px 28px 28px;border:6px solid #e9c46a}
+.service,.promo,.testi,.step{border-radius:120px 120px 22px 22px;border-top:5px solid #e9c46a}
+.icon{border-radius:50% 50% 50% 12px}
+.btn-primary{background:linear-gradient(135deg,#1d6b4f,#14503a)}
+.eyebrow{color:#b07d2b;text-transform:uppercase;letter-spacing:.18em}
+.section h2::after{content:" ✦ ✦ ✦";color:#e9c46a;font-size:.6em;vertical-align:middle}
+.demo-bar{background:#14503a}
